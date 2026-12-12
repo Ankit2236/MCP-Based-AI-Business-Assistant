@@ -1,0 +1,18 @@
+
+[
+  {
+    "id": 1,
+    "title": "Payment Gateway Documentation",
+    "content": "If payment is deducted but the order remains pending, verify the transaction ID and check payment gateway status. Allow up to 30 minutes for status synchronization."
+  },
+  {
+    "id": 2,
+    "title": "Refund Policy",
+    "content": "Refunds are processed within 5 to 7 business days after successful refund initiation."
+  },
+  {
+    "id": 3,
+    "title": "Technical Support Guide",
+    "content": "For technical issues, collect error messages, user details and reproduction steps before escalating to the development team."
+  }
+]

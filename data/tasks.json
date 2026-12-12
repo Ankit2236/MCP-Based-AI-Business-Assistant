@@ -1,0 +1,65 @@
+[
+    {
+        "task_id": "TASK-001",
+        "project_id": "PROJ-001",
+        "task_name": "Create Homepage UI",
+        "description": "Develop the homepage using React and CSS.",
+        "status": "In Progress",
+        "assigned_to": "Frontend Developer",
+        "priority": "High"
+    },
+    {
+        "task_id": "TASK-002",
+        "project_id": "PROJ-002",
+        "task_name": "Integrate Payment API",
+        "description": "Connect the payment gateway API with the backend.",
+        "status": "Pending",
+        "assigned_to": "Backend Developer",
+        "priority": "High"
+    },
+    {
+        "task_id": "TASK-003",
+        "project_id": "PROJ-003",
+        "task_name": "Build Ticket Classifier",
+        "description": "Implement AI-based customer support ticket classification.",
+        "status": "Completed",
+        "assigned_to": "AI Developer",
+        "priority": "Medium"
+    },
+    {
+        "task_id": "TASK-004",
+        "project_id": "PROJ-001",
+        "task_name": "Create Login Page",
+        "description": "Develop login page using React.",
+        "status": "Pending",
+        "assigned_to": "Frontend Developer",
+        "priority": "High"
+    },
+    {
+        "task_id": "TASK-005",
+        "project_id": "PROJ-001",
+        "task_name": "MCP Approval Success Test",
+        "description": "Testing successful task creation after approval.",
+        "status": "Pending",
+        "assigned_to": "Frontend Developer",
+        "priority": "High"
+    },
+    {
+        "task_id": "TASK-006",
+        "project_id": "PROJ-001",
+        "task_name": "Client Approval Test",
+        "description": "Testing task creation through Python MCP Client.",
+        "status": "Pending",
+        "assigned_to": "Frontend Developer",
+        "priority": "High"
+    },
+    {
+        "task_id": "TASK-007",
+        "project_id": "PROJ-001",
+        "task_name": "Build Dashboard UI",
+        "description": "Develop a dashboard interface using React",
+        "status": "Pending",
+        "assigned_to": "Frontend Developer",
+        "priority": "High"
+    }
+]

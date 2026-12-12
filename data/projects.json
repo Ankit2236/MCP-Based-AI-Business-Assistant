@@ -1,0 +1,24 @@
+
+[
+  {
+    "project_id": "PROJ-001",
+    "project_name": "Business Website",
+    "description": "Developing a business website with frontend and backend.",
+    "status": "In Progress",
+    "team": "Development Team"
+  },
+  {
+    "project_id": "PROJ-002",
+    "project_name": "Payment Gateway Integration",
+    "description": "Integrating a secure payment gateway into the application.",
+    "status": "Pending",
+    "team": "Backend Team"
+  },
+  {
+    "project_id": "PROJ-003",
+    "project_name": "AI Customer Support",
+    "description": "Building an AI-powered customer support system.",
+    "status": "Completed",
+    "team": "AI Development Team"
+  }
+]
